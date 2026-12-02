@@ -86,7 +86,7 @@ jobs:
           set -euo pipefail
           cat > "$RUNNER_TEMP/ruff-requirements.txt" <<'REQ'
           # renovate: datasource=pypi depName=ruff
-          ruff==0.15.9 \
+          ruff==0.17.3 \
               --hash=sha256:2b0c7c341f68adb01c488c3b7d4b49aa8ea97409eae6462d860a79cf55f431b6
           REQ
           pip install --require-hashes --only-binary=:all: -r "$RUNNER_TEMP/ruff-requirements.txt"
