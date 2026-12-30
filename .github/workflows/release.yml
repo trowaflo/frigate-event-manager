@@ -8,7 +8,7 @@ permissions: read-all
 
 jobs:
   release:
-    uses: trowaflo/github-actions/.github/workflows/release.yml@9c55705cbbca2481656de92c10402a7d27ef61ab # v5.0.0
+    uses: trowaflo/github-actions/.github/workflows/release.yml@ca045f2ae599f6501efc0537d446c118d05f10ae # v7.0.0
     permissions:
       contents: write
       pull-requests: write
